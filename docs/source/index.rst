@@ -1,6 +1,13 @@
 temporaldata documentation
 ==========================
 
+.. warning::
+    **This package is no longer maintained.** All functionality has moved to
+    `torch_brain <https://torch-brain.readthedocs.io/en/latest/>`__, where active development continues.
+
+    Replace ``from temporaldata import ...`` with ``from torch_brain.data import ...``.
+    See the `migration guide <https://github.com/neuro-galaxy/torch_brain/blob/main/howto/MIGRATE_TO_v0.2.md>`__ for details.
+
 **temporaldata** is a Python package for easily working with temporal data. It provides
 advanced data structures and methods to work with multi-modal, multi-resolution 
 time series data.
